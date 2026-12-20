@@ -5,16 +5,16 @@ Rendering a single frame headlessly:
 
 -   This tutorial assumes you have followed steps from [Blender Command
     Line
-    Rendering](/wiki/spaces/UAHPC/pages/75990901/Blender+Command+Line+Rendering)
+    Rendering](../command_line_rendering/)
     to get a copy of blender and a folder to work in.
 -   **Download the blender file
-    [test-headless.blend](/wiki/download/attachments/75989477/test-headless.blend?version=1&modificationDate=1664484241000&cacheVersion=1&api=v2)
+    test-headless.blend
     to your hpc workspace**
 -   It also assumes an understanding of singularity commands for working
     with
-    containers [Containers](/wiki/spaces/UAHPC/pages/75990594/Containers),
+    containers [Containers](../../../../software/containers/what_are_containers/),
     and  [Introduction to Containers on
-    HPC](/wiki/spaces/UAHPC/pages/75989283/Introduction+to+Containers+on+HPC)
+    HPC](../../../../software/containers/containers_on_hpc/)
 
 ### Attribution
 
@@ -165,7 +165,7 @@ to the script.
 
 The file on the right is our slurm batch submission script named
 `batch.sh`. Read more about them in [Jobs and
-Scheduling](/wiki/spaces/UAHPC/pages/75989245/Jobs+and+Scheduling). The
+Scheduling](../../../batch_jobs/). The
 content of this one is:
 
     #!/bin/bash

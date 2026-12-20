@@ -38,7 +38,7 @@ OOD Remote Desktop Session
 Start up Open On Demand by going to
 <a href="http://ood.hpc.arizona.edu" class="external-link">ood.hpc.arizona.edu</a>
 or reading up about [OOD within our
-documentation](/wiki/spaces/UAHPC/pages/75990636/Open+On+Demand)
+documentation](../../../open_on_demand/)
 
 class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img src="../../all_images/uarizona.atlassian.net/wiki/download/thumbnails/75990901/image2022-3-29_17-6-14.pngversion=1modificationDate=1648598775000cacheVersion=1api=v2width=758height=400" class="confluence-embedded-image" srcset="../../all_images/uarizona.atlassian.net/wiki/download/thumbnails/75990901/image2022-3-29_17-6-14.pngversion=1modificationDate=1648598775000cacheVersion=1api=v2width=1280height=675 2x, ../../all_images/uarizona.atlassian.net/wiki/download/thumbnails/75990901/image2022-3-29_17-6-14.pngversion=1modificationDate=1648598775000cacheVersion=1api=v2width=758height=400 1x" height="400" /></span>
 
@@ -76,11 +76,11 @@ class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img sr
 
 Download blender with this `wget`  command from their clarkson mirror
 
-    wget "../../all_images/mirror.clarkson.edu/blender/release/Blender2.93/blender-2.93.8-linux-x64.tar.xz"
+    wget "https://mirror.clarkson.edu/blender/release/Blender2.93/blender-2.93.8-linux-x64.tar.xz"
 
  This lets us download the Long Term Support version of blender from
 their homepage
-<a href="../../all_images/www.blender.org/download/lts/2-93/" class="external-link">../../all_images/www.blender.org/download/lts/2-93/</a>
+<a href="https://download.blender.org/release/Blender2.93/" class="external-link">https://download.blender.org/release/Blender2.93/</a>
 
 Also make sure to uncompress the `tar.xz`  at the end using this command
 
