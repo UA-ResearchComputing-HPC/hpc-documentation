@@ -4,6 +4,10 @@ Efficient and effective use of high-performance computing (HPC) resources requir
 
 Please refer to our page on [Acceptable Use](../acceptable_use) for guidelines related to controlled data and federal regulations.
 
+!!! warning "System Health Warning"
+
+    The HPC is a shared campus resource that supports the work of hundreds of University of Arizona researchers. We expect that our users take reasonable precautions to ensure that their activity respects the health and integrity of our systems so that this work can continue uninterrupted. The execution of intentionally harmful, malicious, or dangerous code is forbidden. 
+
 While all of the items below are imporant to cultivating a smooth HPC experience, critically important issues are <mark>highlighted</mark>. 
 
 ## Basic Skills

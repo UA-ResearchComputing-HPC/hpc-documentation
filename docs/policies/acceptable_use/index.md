@@ -1,6 +1,6 @@
 # Acceptable Use
 
-High Performance Computing (HPC) facility users are responsible for [complying with all University policies](https://policy.arizona.edu/information-technology/acceptable-use-computers-and-networks-policy).
+High Performance Computing (HPC) facility users are responsible for [complying with all University policies](https://policy.arizona.edu/information-technology/acceptable-use-computers-and-networks-policy) in addition to our [agentic ai policies](../agentic_ai/) and [standard practices](../standard_practices/).
 
 The supercomputers represent a unique resource for the campus community. These computers have special characteristics that are not found, or are of limited availability, on other central computers, including parallel processing, large memory, and a Linux operating system. The UArizona HPC resources require close supervision by those charged with management of these resources.  
 

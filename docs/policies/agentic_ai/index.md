@@ -12,6 +12,14 @@ AI agents can take actions that are unintended by the researcher, generate large
 
 This policy establishes requirements for the use of agentic AI, autonomous workflows, coding assistants, large language models (LLMs), and traditional machine-learning applications on University of Arizona Research Computing HPC systems.
 
+!!! warning "User Responsibility Statement"
+
+    HPC users are directly responsible for actions taken by their agents, whether those actions were explicitly instructed or not. You are expected to take proper precautions when using our systems. 
+    
+    Instructing agents to violate any of the policies on this page, [acceptable use](../acceptable_use/), or [standard practices](../standard_practices/) is forbidden. 
+    
+    Prompting agents to perform potentially dangerous activities on HPC for any purpose, including testing, is forbidden. 
+
 ## Policy
 
 AI agents may not independently create, submit, modify, or operate HPC jobs or execute system commands without explicit user approval of the actions being performed.
