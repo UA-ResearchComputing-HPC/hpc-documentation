@@ -2,11 +2,16 @@
 
 ## Affiliation Loss Policy
 
+
+
 When you lose affiliation with the university, such as through graduation or leaving a work position, access to HPC resources will be automatically terminated on the effective date listed in the University of Arizona Records Database. You will receive an automated email notification from our systems with your account's deactivation date.
 
 ==We are unable to extend HPC access for those losing affiliation==. However, you may retain access by registering as a [Designated Campus Colleague (DCC)](https://it.arizona.edu/service/designated-campus-colleague-accounts) through Human Resources. 
 
-See below for more information on the specific effects of affiliation loss and our data retention policies. 
+See below for more information on the specific effects of affiliation loss and our [data retention policies](#data-after-affiliation-loss). 
+
+!!! danger "Back up your data!"
+    ==Data owned by users who have lost university affiliation **may be purged.**== Please pay attention to any automated emails informing you of upcoming affiliation loss (either for yourself or your faculty sponsor) and ensure that all important data are ==**backed up**== to an appropriate offsite location. 
 
 
 ## Principal Investigator (PI) Loss of Affiliation
@@ -26,7 +31,7 @@ PIs who retire **without** emeritus status, or who leave The University of Arizo
 - They may not request additional storage such as xdisk.
 - They must be sponsored by an active university PI or faculty member to maintain continued access the system. To request HPC sponsorship, see the **I'm a student, postdoc, staff member, or Designated Campus Colleague** dropdown under **How to Register** on our [account creation page](../../registration_and_access/account_creation/).
 
-Note that they will be able to retain their `/groups` storage space. However, if there is a gap between when their faculty position ends and their DCC status begins, their `/groups` allocation may be removed for the duration of their affiliation loss and all associated data deleted. ==It's important to back up all HPC data to prevent unwanted loss==. If any files have been removed, retrieval may be possible if you [contact our consulting services](../../support_and_training/consulting_services/) *as soon as possible*. Retrieval of deleted `/groups` data after 90 days have elapsed is not possible. 
+Note that they will be able to retain their `/groups` storage space. ==However, if there is a gap between when their faculty position ends and their DCC status begins, their `/groups` allocation may be removed for the duration of their affiliation loss and all associated data deleted. It's important to back up all HPC data to prevent unwanted loss==. If any files have been removed, retrieval may be possible if you [contact our consulting services](../../support_and_training/consulting_services/) *as soon as possible*. Retrieval of deleted `/groups` data after 90 days have elapsed is not possible. 
 
 ## Sponsored Users Loss of Affiliation
 
@@ -38,6 +43,10 @@ If DCC status is obtained prior to the account deletion date, no further action 
 
 
 ## Data After Affiliation Loss
+
+!!! danger "Back up your data!"
+    ==Data owned by users who have lost university affiliation **may be purged.**== Please pay attention to any automated emails informing you of upcoming affiliation loss (either for yourself or your faculty sponsor) and ensure that all important data are ==**backed up**== to an appropriate offsite location. 
+    
 
 ### Home Directories
 
@@ -51,15 +60,13 @@ Files in `/groups` will persist for as long as that space is available. This mea
 
 ### Data in `/xdisk`
 
-If an `/xdisk` directory exists for an HPC group, it will persist until its expiration date or it is manually deleted. 
+If a PI sponsor associated with an xdisk loses university affiliation, their xdisk will be deleted along with all associated data. 
 
-If the PI sponsor associated with that xdisk leaves the university without emeritus or DCC status, their xdisk will remain until it expires, then will be deleted along with all associated data. 
-
-PIs who retire without emeritus status or who have DCC status will not be able to request a new xdisk once their previous xdisk has been deleted. 
+PIs who retire without emeritus status or who have DCC status after losing affiliation will not be able to request a new xdisk once their previous xdisk has been deleted. 
 
 PIs with emeritus status retain their HPC sponsor status and may request a new xdisk. 
 
-Files in `/xdisk` will persist for as long as that space is available. This means that if a group member loses access to the system, their files will remain in this communal storage location and will not be purged by our systems until the xdisk allocation expires.
+Files in `/xdisk` will persist for as long as that space is available. This means that if a group member loses access to the system, their files will remain in this communal storage location and will not be purged by our systems until the xdisk allocation itself is purged, deleted, or expires.
 
 
 
